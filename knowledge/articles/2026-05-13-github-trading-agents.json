@@ -1,0 +1,22 @@
+{
+  "title": "TauricResearch / TradingAgents",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "source": "github-trending",
+  "popularity": 5683,
+  "summary": "基于多 Agent LLM 的金融交易框架，通过多个协作式大语言模型 Agent 实现自主金融交易决策，涵盖市场分析、策略生成和执行等全流程",
+  "analysis": {
+    "detailed_summary": "TradingAgents 是一个模拟真实交易公司运作模式的多 Agent LLM 金融交易框架，基于 LangGraph 构建。框架包含四类协作 Agent：（1）分析师团队（基本面分析师、情绪分析师、新闻分析师、技术分析师）；（2）研究团队（看多/看空研究员，通过结构化辩论平衡风险与收益）；（3）交易 Agent（综合分析和研究结果做出交易决策）；（4）风险管理与投资组合经理（评估波动率、流动性等风险因素，审批/拒绝交易提案）。支持 13+ 个 LLM 提供商（OpenAI、Google、Anthropic、xAI、DeepSeek、Qwen、GLM、MiniMax、OpenRouter、Ollama、Azure 等），提供交互式 CLI 界面和 Python API，具备决策日志持久化、LangGraph 检查点恢复、Docker 部署等生产特性。已有学术论文发表于 arXiv（2412.20138），当前版本为 v0.2.5。",
+    "highlights": [
+      "架构亮点：模拟真实交易公司的多 Agent 协作架构，包含分析师团队（4 角色）、研究团队（多空辩论）、交易 Agent、风险管理+投资组合经理，形成完整的投资决策链",
+      "兼容性亮点：支持 13+ 个 LLM 提供商（OpenAI、Anthropic、Google、xAI、DeepSeek、Qwen、GLM、MiniMax、Ollama、Azure 等），覆盖国内外主流模型，包含中国大陆区域端点支持",
+      "研究亮点：已有 arXiv 学术论文支撑（2412.20138），v0.2.5 版本包含结构化输出 Agent、检查点恢复、持久化决策日志、回测等生产级功能"
+    ],
+    "score": 7,
+    "score_reason": "学术背景扎实（arXiv 论文），多 Agent 架构设计合理（模拟真实交易公司），支持 13+ LLM 提供商，提供完整 CLI 和 Python API。对金融 AI 研究者和量化交易开发者有直接实用价值。但因涉及金融交易的敏感领域，框架输出需人工审核，且实际交易表现受多因素影响。",
+    "tags": ["AI/LLM", "开源工具", "数据科学"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

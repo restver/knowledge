@@ -1,0 +1,22 @@
+{
+  "title": "AIDC-AI / Pixelle-Video",
+  "url": "https://github.com/AIDC-AI/Pixelle-Video",
+  "source": "github-trending",
+  "popularity": 4301,
+  "summary": "AI 全自动短视频引擎，由 AIDC（阿里巴巴达摩院）出品，利用 AI 技术实现短视频的全自动化生产，涵盖脚本生成、素材编排和视频合成",
+  "analysis": {
+    "detailed_summary": "Pixelle-Video 是阿里巴巴达摩院 AIDC 团队出品的 AI 全自动短视频引擎，只需输入一个主题关键词即可自动完成：撰写视频文案、生成 AI 配图/视频、合成语音解说、添加背景音乐、一键合成视频。基于 ComfyUI 架构实现模块化设计，每个环节支持灵活定制：LLM 支持 GPT、通义千问、DeepSeek、Ollama 等；TTS 支持 Edge-TTS、Index-TTS 及声音克隆；图像生成基于 ComfyUI 工作流，支持 WAN 2.1 等模型；提供多种视频模板（竖屏/横屏/方形）。最新版本新增数字人口播、图生视频、动作迁移等高级功能。提供 Windows 一键整合包和 Streamlit Web 界面，15.4K star，Apache 2.0 开源协议。支持完全免费运行（Ollama + 本地 ComfyUI）和云端方案。",
+    "highlights": [
+      "自动化亮点：真正实现从主题输入到成片输出的一键全自动化流程，涵盖文案-AI配图-语音-配乐-合成全链路，零剪辑经验即可使用",
+      "灵活性亮点：基于 ComfyUI 架构的原子能力组合设计，每个环节可独立替换（LLM/TTS/图像模型/视频模板），支持自定义工作流和素材上传",
+      "生态亮点：15.4K star 活跃社区，达摩院 AIDC 团队维护，支持数字人口播、动作迁移、图生视频等前沿功能，提供 Windows 一键包降低使用门槛"
+    ],
+    "score": 6,
+    "score_reason": "AI 视频自动生成是热门方向，项目来自阿里达摩院且社区活跃（15.4K star），功能全面。但对开发者日常编码工作的直接帮助有限，更适合内容创作者和自媒体从业者。作为了解 AIGC 在视频领域应用的参考项目值得了解。",
+    "tags": ["AI/LLM", "开源工具", "新发布"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

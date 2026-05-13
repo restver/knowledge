@@ -1,0 +1,22 @@
+{
+  "title": "ruvnet / ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "source": "github-trending",
+  "popularity": 7088,
+  "summary": "面向 Claude 的领先 Agent 编排平台，支持部署智能多 Agent 集群、协调自主工作流、构建对话式 AI 系统，具备企业级架构和自学习集群智能，原生集成 Claude Code 和 Codex",
+  "analysis": {
+    "detailed_summary": "Ruflo（前身为 Claude Flow）是一个面向 Claude Code 的多 Agent 编排平台，提供 100+ 个专业化 Agent、32 个 Claude Code 插件、60+ 个 CLI 命令和约 210 个 MCP 工具。核心能力包括：集群协调（支持层级、网格、自适应拓扑，含共识机制）、自学习记忆（SONA 神经网络模式、ReasoningBank、轨迹学习）、Agent 联邦（跨机器/跨组织的零信任 Agent 协作，含 mTLS + ed25519 认证、PII 清理、行为信任评分）、向量数据库（HNSW 索引的 AgentDB，号称比暴力搜索快 150-12500 倍）。提供 Web UI（flo.ruv.io，多模型聊天界面）和目标规划器（goal.ruv.io，基于 GOAP A* 的任务分解与调度）。底层基于 Rust 引擎，支持 Claude、GPT、Gemini、Cohere、Ollama 等多 LLM 提供商。项目体量庞大且功能丰富，但需要评估其在生产环境中的实际稳定性。",
+    "highlights": [
+      "规模亮点：提供 100+ 专业化 Agent、32 个 Claude Code 插件、约 210 个 MCP 工具，是目前 Claude Code 生态中最全面的多 Agent 编排方案之一",
+      "架构亮点：Agent 联邦机制支持跨组织零信任协作，结合 mTLS + ed25519 认证、14 类型 PII 检测管线、行为信任评分，具备企业级安全考量",
+      "技术亮点：集成 GOAP A* 目标规划器，能将自然语言目标分解为可执行的动作树，支持自适应重规划，结合 SONA 自学习使系统随使用逐步优化"
+    ],
+    "score": 7,
+    "score_reason": "功能覆盖面极广（100+ Agent、32 插件、210 MCP 工具），技术架构先进（联邦协作、自学习、GOAP 规划）。但项目来自个人开发者（ruvnet），功能列表虽多但生产级稳定性需要验证，且学习曲线较陡峭。对需要大规模 Agent 编排的团队有直接帮助，但对普通开发者可能过于复杂。",
+    "tags": ["AI/LLM", "开源工具", "架构设计"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

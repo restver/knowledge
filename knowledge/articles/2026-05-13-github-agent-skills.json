@@ -1,0 +1,22 @@
+{
+  "title": "addyosmani / agent-skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "source": "github-trending",
+  "popularity": 11791,
+  "summary": "面向 AI 编码 Agent 的生产级工程技能集合，由知名开发者 Addy Osmani 发起，提供可复用的 Agent 技能模板和最佳实践",
+  "analysis": {
+    "detailed_summary": "agent-skills 是由 Google 资深工程师、知名前端专家 Addy Osmani 发起的开源项目，提供 22 个面向 AI 编码 Agent 的生产级工程技能。这些技能按照软件开发全生命周期组织：Define（定义需求）、Plan（规划任务）、Build（编码实现）、Verify（验证测试）、Review（代码审查）、Ship（发布部署），每个阶段都有对应的技能和 7 个斜杠命令（/spec、/plan、/build、/test、/review、/code-simplify、/ship）。技能设计融入了 Google 工程文化中的最佳实践，包括 Hyrum 定律、Beyonce 规则、测试金字塔、变更大小控制等。每个技能都是结构化的工作流，包含步骤、验证门和反合理化表格（防止 Agent 跳过关键步骤）。支持 Claude Code、Cursor、Gemini CLI、Windsurf、GitHub Copilot 等主流 AI 编码工具。同时提供 3 个专家 Agent 人设（code-reviewer、test-engineer、security-auditor）和 4 个参考清单。",
+    "highlights": [
+      "方法论亮点：22 个技能覆盖软件开发全生命周期，融入 Google 工程实践（Hyrum 定律、测试金字塔、变更大小控制、Shift Left 等），每个技能包含反合理化表格防止 Agent 走捷径",
+      "兼容性亮点：同时支持 Claude Code、Cursor、Gemini CLI、Windsurf、GitHub Copilot、OpenCode、Kiro 等主流 AI 编码工具，以纯 Markdown 技能文件实现跨平台兼容",
+      "实用性亮点：7 个斜杠命令映射开发全流程（/spec 到 /ship），3 个专家 Agent 人设（code-reviewer、test-engineer、security-auditor）可直接用于针对性审查"
+    ],
+    "score": 8,
+    "score_reason": "由 Addy Osmani（Google 资深工程师）发起，22 个结构化的生产级工程技能覆盖了软件开发全生命周期，融入了 Google 工程最佳实践。支持几乎所有主流 AI 编码工具，能立即提升日常开发中 AI Agent 的输出质量。对使用 AI 编码工具的开发者有直接帮助。",
+    "tags": ["AI/LLM", "开源工具", "教程/指南", "架构设计"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

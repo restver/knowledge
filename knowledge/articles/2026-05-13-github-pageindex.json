@@ -1,0 +1,22 @@
+{
+  "title": "VectifyAI / PageIndex",
+  "url": "https://github.com/VectifyAI/PageIndex",
+  "source": "github-trending",
+  "popularity": 4351,
+  "summary": "面向无向量、基于推理的 RAG 的文档索引系统，颠覆传统向量检索方式，通过推理能力实现更精准的文档检索和知识提取",
+  "analysis": {
+    "detailed_summary": "PageIndex 是一个颠覆传统向量检索的 RAG 系统，灵感来自 AlphaGo，核心思路是用 LLM 推理替代向量相似度搜索。系统工作分两步：首先为文档生成层次化的树结构索引（类似增强版目录），然后通过 LLM 在树结构上进行推理式检索。相比传统向量 RAG，PageIndex 具有以下优势：无需向量数据库、无需文档分块（保留自然章节结构）、检索过程可解释可追溯（提供页码和章节引用）、上下文感知（考虑完整对话历史和领域知识）。在 FinanceBench 金融文档分析基准测试中达到 98.7% 的准确率（SOTA）。支持 PDF 和 Markdown 文档，提供自托管（开源）和云服务两种部署方式，可通过 MCP 或 API 集成。最新版本新增了 Agent 化的 Vectorless RAG 示例（基于 OpenAI Agents SDK）和 PageIndex File System（支持百万级文档的跨文档检索）。",
+    "highlights": [
+      "性能亮点：在 FinanceBench 金融文档分析基准测试中达到 98.7% 准确率（SOTA），大幅超越传统向量 RAG 方案，证明推理式检索在专业文档场景的显著优势",
+      "理念亮点：受 AlphaGo 启发，用 LLM 推理替代向量相似度搜索，核心论点是'相似性不等于相关性'，检索应基于推理而非近似匹配，从根本上重新定义了 RAG 的方法论",
+      "工程亮点：无需向量数据库、无需文档分块、检索过程可解释可追溯（页码+章节引用），支持 PDF/Markdown，提供自托管+云服务+MCP/API 多种集成方式"
+    ],
+    "score": 8,
+    "score_reason": "提出了 RAG 领域的重要范式转变——从向量相似度搜索转向 LLM 推理式检索，在 FinanceBench 上以 98.7% 准确率验证了有效性。对处理专业长文档（金融报告、法律文件、学术论文）的场景有直接应用价值。理念创新且工程化程度高，是 RAG 技术发展的重要方向。",
+    "tags": ["AI/LLM", "数据科学", "架构设计"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

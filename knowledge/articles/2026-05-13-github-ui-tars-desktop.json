@@ -1,0 +1,22 @@
+{
+  "title": "bytedance / UI-TARS-desktop",
+  "url": "https://github.com/bytedance/UI-TARS-desktop",
+  "source": "github-trending",
+  "popularity": 3872,
+  "summary": "字节跳动推出的开源多模态 AI Agent 桌面应用平台，连接前沿 AI 模型和 Agent 基础设施，支持 GUI 自动化交互，实现原生桌面环境下的智能操作",
+  "analysis": {
+    "detailed_summary": "UI-TARS-desktop 是字节跳动推出的多模态 AI Agent 技术栈，目前包含两个核心项目：Agent TARS（通用多模态 AI Agent 平台）和 UI-TARS Desktop（桌面端 GUI Agent）。Agent TARS 提供了 CLI 和 Web UI，通过多模态 LLM 和 MCP 工具集成实现接近人类的工作流，核心特性包括一键开箱即用的 CLI、混合浏览器 Agent（GUI Agent + DOM + 混合策略）、协议驱动的 Event Stream 和原生 MCP 集成。UI-TARS Desktop 则提供本地 GUI Agent，支持本地/远程计算机操作和浏览器操作，由 UI-TARS 和 Seed-1.5-VL/1.6 系列模型驱动。项目支持 Anthropic、Volcengine 等多个模型提供商，提供跨平台支持（Windows/macOS/Browser），底层使用 Node.js 构建。",
+    "highlights": [
+      "能力亮点：Agent TARS 实现了混合浏览器 Agent 策略（GUI Agent + DOM + 混合模式），支持自然语言指令完成复杂 Web 操作（如自动在 Priceline 预订机票、在 Booking.com 预订酒店），展示接近人类的 GUI 交互能力",
+      "架构亮点：协议驱动的 Event Stream 统一驱动上下文工程和 Agent UI，内核基于 MCP 构建，支持挂载外部 MCP Server 连接真实世界工具，具备良好的可扩展性",
+      "生态亮点：字节跳动官方出品，集成本地/远程计算机操作和浏览器操作，支持多种前沿视觉语言模型（UI-TARS、Seed-1.5-VL/1.6），在 GUI 自动化领域处于前沿位置"
+    ],
+    "score": 8,
+    "score_reason": "字节跳动官方开源项目，在多模态 GUI Agent 领域处于前沿。Agent TARS 的混合浏览器策略和 Event Stream 驱动架构设计优秀，展示了接近人类的 GUI 自动化能力。对 AI Agent 开发者和自动化测试工程师有直接参考价值，是了解下一代人机交互方式的重要项目。",
+    "tags": ["AI/LLM", "开源工具", "架构设计"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

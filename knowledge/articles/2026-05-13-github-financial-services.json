@@ -1,0 +1,22 @@
+{
+  "title": "anthropics / financial-services",
+  "url": "https://github.com/anthropics/financial-services",
+  "source": "github-trending",
+  "popularity": 13176,
+  "summary": "Anthropic 官方推出的金融服务领域 AI Agent 框架，将 Claude 大模型能力应用于金融分析、风险管理和交易决策等场景",
+  "analysis": {
+    "detailed_summary": "这是 Anthropic 官方推出的金融服务垂直领域 AI Agent 框架，提供了完整的 Agent 系统、技能模板和数据连接器。框架包含 9 个命名 Agent（如 Pitch Agent、Market Researcher、GL Reconciler、KYC Screener 等），覆盖投资银行、股票研究、私募股权、财富管理和基金运营等金融垂直领域。所有内容同时支持 Claude Cowork 插件和 Claude Managed Agents API 两种部署方式。集成了 11 个 MCP 数据连接器（包括 Daloopa、Morningstar、S&P Global、FactSet、Moody's、LSEG、PitchBook 等顶级金融数据提供商），提供 50+ 个专业技能（如 /comps、/dcf、/earnings 等斜杠命令）和 6 个垂直领域插件。所有内容基于 Markdown 和 JSON 文件，无需构建步骤。",
+    "highlights": [
+      "架构亮点：所有 Agent 同时支持 Claude Cowork 插件和 Managed Agents API 两种部署方式，同一套系统提示词和技能，用户自由选择运行环境",
+      "集成亮点：原生集成 11 个顶级金融数据提供商的 MCP 连接器（Daloopa、Morningstar、S&P Global、FactSet、Moody's、LSEG、PitchBook 等），提供了从数据接入到分析输出的完整链路",
+      "覆盖亮点：9 个命名 Agent + 6 个垂直领域插件覆盖了投资银行、股票研究、私募股权、财富管理、基金运营、KYC 合规等金融行业核心工作流"
+    ],
+    "score": 9,
+    "score_reason": "Anthropic 官方出品，代表了 AI 大模型在金融行业落地的标杆级方案。9 个端到端 Agent、50+ 专业技能、11 个 MCP 金融数据连接器，以及完整的双模式部署架构（Cowork + Managed Agent），使其成为目前最成熟的垂直领域 AI Agent 框架之一。对于金融行业从业者有改变工作方式的潜力。",
+    "tags": ["AI/LLM", "架构设计", "新发布", "行业动态"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

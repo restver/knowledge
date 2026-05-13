@@ -1,0 +1,22 @@
+{
+  "title": "CloakHQ / CloakBrowser",
+  "url": "https://github.com/CloakHQ/CloakBrowser",
+  "source": "github-trending",
+  "popularity": 5488,
+  "summary": "隐身 Chromium 浏览器，通过源码级指纹补丁通过所有机器人检测测试（30/30 全部通过），可作为 Playwright 的即插即用替代品，适用于 AI 爬虫和数据采集场景",
+  "analysis": {
+    "detailed_summary": "CloakBrowser 是一款基于 Chromium 源码级修改的隐身浏览器，通过在 C++ 源码层面修改浏览器指纹（而非 JS 注入或配置调整）来绕过机器人检测。当前版本基于 Chromium 146，包含 57 个源码级补丁，覆盖 canvas、WebGL、audio、fonts、GPU、screen、WebRTC、network timing、automation signals、CDP input behavior 等维度。在 30+ 个检测站点的测试中全部通过，reCAPTCHA v3 得分达到 0.9（人类水平），Cloudflare Turnstile 自动通过。提供 Python（pip install cloakbrowser）和 JavaScript（npm install cloakbrowser）双语言支持，是 Playwright/Puppeteer 的即插即用替代品（只需更改 import 一行代码）。内置 humanize=True 模式，可模拟人类鼠标轨迹（贝塞尔曲线）、键盘节奏和滚动行为。支持持久化配置、指纹种子管理、GeoIP 自动检测、SOCKS5 代理、Docker 部署等。同时提供 Browser Profile Manager（Multilogin/GoLogin 的开源替代方案）。",
+    "highlights": [
+      "技术亮点：57 个 C++ 源码级补丁在编译阶段修改 Chromium 指纹，而非 JS 注入或配置级别修改，30/30 检测站点全部通过，reCAPTCHA v3 得分 0.9，从根本上区别于 playwright-stealth 等表面方案",
+      "易用性亮点：Playwright/Puppeteer 即插即用替代，仅需 3 行代码即可迁移，Python 和 JavaScript 双语言支持，二进制文件自动下载，零配置启动",
+      "生态亮点：原生集成 browser-use、Crawl4AI、Scrapling、Stagehand、LangChain、Selenium 等主流自动化框架，提供 Docker 镜像、AWS Lambda 部署方案和 Browser Profile Manager（Multilogin 开源替代）"
+    ],
+    "score": 8,
+    "score_reason": "在隐身浏览器领域实现了技术突破——57 个 C++ 源码级补丁从根本上解决了指纹检测问题，30/30 检测通过、reCAPTCHA v3 得分 0.9 的成绩在同类工具中领先。即插即用的 Playwright 替代设计和双语言支持使其极易上手。对于从事 Web 自动化、数据采集和 AI Agent 浏览器操作的开发者有直接帮助。",
+    "tags": ["DevOps", "安全", "开源工具", "前端"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "decolua / 9router",
+  "url": "https://github.com/decolua/9router",
+  "source": "github-trending",
+  "popularity": 5204,
+  "summary": "无限免费 AI 编码路由工具，可将 Claude Code、Codex、Cursor、Cline、Copilot 等 AI 编码工具连接到免费的 Claude/GPT/Gemini，支持 40+ 供应商自动故障切换，RTK 技术减少 40% token 消耗",
+  "analysis": {
+    "detailed_summary": "9Router 是一个 AI 编码工具的统一路由代理，运行在本地（localhost:20128），提供 OpenAI 兼容的 API 端点。核心功能包括：（1）RTK Token Saver——自动压缩 git diff、grep、ls、tree 等工具输出，节省 20-40% 的输入 token；（2）三级自动降级策略——订阅级（Claude Code/Codex/Copilot）→ 低价级（GLM $0.6/1M、MiniMax $0.2/1M）→ 免费级（Kiro 无限免费、OpenCode Free 无需认证、Vertex AI $300 免费额度）；（3）多账户轮询和 OAuth 自动刷新；（4）格式转换——在 OpenAI、Claude、Gemini、Cursor、Kiro 等不同 API 格式间无缝转换。支持 40+ 个 AI 供应商和 100+ 个模型，配备 Next.js 构建的 Web Dashboard 用于实时配额追踪、用量分析和组合管理。技术栈为 Node.js 20+ / Next.js 16 / React 19 / Tailwind CSS 4。",
+    "highlights": [
+      "成本亮点：RTK Token Saver 自动压缩工具输出节省 20-40% token，配合 Kiro（免费 Claude 无限使用）和 OpenCode Free（零认证），可实现 $0 成本 AI 编码",
+      "架构亮点：三级自动降级（订阅→低价→免费）+ 40+ 供应商自动故障切换，确保编码永不停歇，多账户轮询进一步提升可用性",
+      "兼容性亮点：统一 OpenAI 兼容端点，支持 Claude Code、Codex、Cursor、Cline、Copilot、OpenClaw 等所有主流 AI 编码工具，API 格式自动转换（OpenAI/Claude/Gemini/Kiro/Vertex 互通）"
+    ],
+    "score": 8,
+    "score_reason": "解决了 AI 编码工具使用中的核心痛点：成本和限制。RTK 节省 20-40% token + 免费供应商（Kiro 无限 Claude）的组合对开发者极具吸引力。40+ 供应商自动降级确保编码不中断。能立即降低 AI 编码成本并提升可用性，对所有使用 AI 编码工具的开发者有直接帮助。",
+    "tags": ["AI/LLM", "开源工具", "新发布", "性能优化"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-13",
+    "analyzer_version": "1.0"
+  }
+}

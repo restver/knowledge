@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Hmbown / DeepSeek-TUI",
+    "url": "https://github.com/Hmbown/DeepSeek-TUI",
+    "source": "github-trending",
+    "popularity": 20835,
+    "summary": "基于 DeepSeek 模型的终端编码 Agent 工具，支持在命令行界面中直接使用 DeepSeek 大模型进行代码编写和辅助开发，本周获得超过 2 万 star，热度极高"
+  },
+  {
+    "title": "anthropics / financial-services",
+    "url": "https://github.com/anthropics/financial-services",
+    "source": "github-trending",
+    "popularity": 13176,
+    "summary": "Anthropic 官方推出的金融服务领域 AI Agent 框架，将 Claude 大模型能力应用于金融分析、风险管理和交易决策等场景"
+  },
+  {
+    "title": "addyosmani / agent-skills",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "source": "github-trending",
+    "popularity": 11791,
+    "summary": "面向 AI 编码 Agent 的生产级工程技能集合，由知名开发者 Addy Osmani 发起，提供可复用的 Agent 技能模板和最佳实践"
+  },
+  {
+    "title": "ruvnet / ruflo",
+    "url": "https://github.com/ruvnet/ruflo",
+    "source": "github-trending",
+    "popularity": 7088,
+    "summary": "面向 Claude 的领先 Agent 编排平台，支持部署智能多 Agent 集群、协调自主工作流、构建对话式 AI 系统，具备企业级架构和自学习集群智能，原生集成 Claude Code 和 Codex"
+  },
+  {
+    "title": "TauricResearch / TradingAgents",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "source": "github-trending",
+    "popularity": 5683,
+    "summary": "基于多 Agent LLM 的金融交易框架，通过多个协作式大语言模型 Agent 实现自主金融交易决策，涵盖市场分析、策略生成和执行等全流程"
+  },
+  {
+    "title": "CloakHQ / CloakBrowser",
+    "url": "https://github.com/CloakHQ/CloakBrowser",
+    "source": "github-trending",
+    "popularity": 5488,
+    "summary": "隐身 Chromium 浏览器，通过源码级指纹补丁通过所有机器人检测测试（30/30 全部通过），可作为 Playwright 的即插即用替代品，适用于 AI 爬虫和数据采集场景"
+  },
+  {
+    "title": "decolua / 9router",
+    "url": "https://github.com/decolua/9router",
+    "source": "github-trending",
+    "popularity": 5204,
+    "summary": "无限免费 AI 编码路由工具，可将 Claude Code、Codex、Cursor、Cline、Copilot 等 AI 编码工具连接到免费的 Claude/GPT/Gemini，支持 40+ 供应商自动故障切换，RTK 技术减少 40% token 消耗"
+  },
+  {
+    "title": "VectifyAI / PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "source": "github-trending",
+    "popularity": 4351,
+    "summary": "面向无向量、基于推理的 RAG 的文档索引系统，颠覆传统向量检索方式，通过推理能力实现更精准的文档检索和知识提取"
+  },
+  {
+    "title": "AIDC-AI / Pixelle-Video",
+    "url": "https://github.com/AIDC-AI/Pixelle-Video",
+    "source": "github-trending",
+    "popularity": 4301,
+    "summary": "AI 全自动短视频引擎，由 AIDC（阿里巴巴达摩院）出品，利用 AI 技术实现短视频的全自动化生产，涵盖脚本生成、素材编排和视频合成"
+  },
+  {
+    "title": "bytedance / UI-TARS-desktop",
+    "url": "https://github.com/bytedance/UI-TARS-desktop",
+    "source": "github-trending",
+    "popularity": 3872,
+    "summary": "字节跳动推出的开源多模态 AI Agent 桌面应用平台，连接前沿 AI 模型和 Agent 基础设施，支持 GUI 自动化交互，实现原生桌面环境下的智能操作"
+  }
+]
