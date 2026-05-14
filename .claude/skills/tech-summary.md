@@ -69,39 +69,44 @@ allowed-tools:
 将分析结果以 JSON 格式输出到对话中，严格遵循以下结构：
 
 ```json
-{
-  "source": "github-trending",
-  "skill": "tech-summary",
-  "analyzed_at": "2026-05-14",
-  "stats": {
-    "total": 15,
-    "score_distribution": {
-      "9-10": 2,
-      "7-8": 5,
-      "5-6": 6,
-      "1-4": 2
-    }
-  },
-  "trends": {
-    "common_themes": ["共同主题1", "共同主题2"],
-    "new_concepts": ["新概念1", "新概念2"],
-    "watch_directions": ["关注方向1"]
-  },
-  "items": [
-    {
-      "name": "user/repo",
-      "url": "https://github.com/user/repo",
-      "summary": "不超过50字的中文摘要",
-      "highlights": [
-        "亮点1：具体的技术创新或数据支撑",
-        "亮点2：另一方面的优势"
-      ],
-      "score": 8,
-      "score_reason": "评分理由",
-      "tags": ["AI/LLM", "开源工具"]
-    }
-  ]
-}
+[
+  {
+    "analyzed_at": "2026-05-14",
+    "stats": {
+      "total": 15,
+      "score_distribution": {
+        "9-10": 2,
+        "7-8": 5,
+        "5-6": 6,
+        "1-4": 2
+      }
+    },
+    "trends": {
+      "common_themes": ["共同主题1", "共同主题2"],
+      "new_concepts": ["新概念1", "新概念2"],
+      "watch_directions": ["关注方向1"]
+    },
+    "items": [
+      {
+        "title": "original title in English",
+        "url": "https://github.com/user/repo",
+        "source": "github-trending",
+        "popularity": 256,
+        "summary": "不超过50字的中文摘要",
+        "analysis": {
+          "detailed_summary": "扩展中文摘要，深入描述技术细节、应用场景和核心价值",
+          "highlights": [
+            "亮点1：具体的技术创新或实用价值",
+            "亮点2：另一方面的优势或特色"
+          ],
+          "score": 8,
+          "score_reason": "评分理由：简述为什么给这个分数",
+          "tags": ["AI/LLM", "开源工具", "框架/库"]
+        },
+      }
+    ]
+  }
+]
 ```
 
 ## 注意事项

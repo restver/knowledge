@@ -103,19 +103,20 @@ knowledge/raw/github-trending-YYYY-MM-DD.json
 ## 输出格式
 
 ```json
-{
-  "source": "github-trending",
-  "skill": "github-trending",
-  "collected_at": "2026-05-14",
-  "items": [
-    {
-      "name": "user/repo",
-      "url": "https://github.com/user/repo",
-      "summary": "中文摘要：项目名是做什么的工具，为什么值得关注",
-      "stars": 12345,
-      "language": "Python",
-      "topics": ["ai", "llm", "agents"]
-    }
-  ]
-}
+[
+  {
+    "title": "original title in English",
+    "url": "https://github.com/user/repo",
+    "source": "github-trending",
+    "popularity": 256,
+    "summary": "中文摘要，简洁描述该项目或文章的核心内容和技术亮点"
+  },
+  {
+    "title": "HN Discussion: Some Interesting Topic",
+    "url": "https://news.ycombinator.com/item?id=123456",
+    "source": "hacker-news",
+    "popularity": 320,
+    "summary": "中文摘要，概括讨论主题、关键观点和社区反馈"
+  }
+]
 ```
