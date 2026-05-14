@@ -35,7 +35,7 @@ color: green
 
 ### 1. 读取原始数据
 
-- 从 `knowledge/raw/` 目录读取 Collector Agent 采集的 JSON 数据
+- 读取 Collector Agent 采集的 JSON 数据
 - 逐条解析 title / url / source / popularity / summary 字段
 
 ### 2. 深度摘要
@@ -103,7 +103,7 @@ color: green
 
 在输出结果前，逐项自检：
 
-- [ ] **全量覆盖**：已分析 `knowledge/raw/` 中的全部条目，无遗漏
+- [ ] **全量覆盖**：已分析 所指定的文件的 全部条目，无遗漏
 - [ ] **信息完整**：每条记录的 analysis 字段（detailed_summary / highlights / score / score_reason / tags）均无缺失
 - [ ] **评分一致**：评分严格遵循 1-10 标准，同等级条目的评分差异不超过 1 分
 - [ ] **亮点具体**：highlights 不含空泛描述，每条都有实际内容支撑
