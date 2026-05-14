@@ -1,0 +1,22 @@
+{
+  "title": "HN: Teaching Claude Why",
+  "url": "https://news.ycombinator.com/item?id=43842560",
+  "source": "hacker-news",
+  "popularity": 234,
+  "summary": "Anthropic 发布关于如何通过'教学推理'方式训练 Claude 的技术文章，探讨让 AI 模型理解'为什么'而不仅仅是'做什么'，对 AI 训练方法论和模型可解释性有重要参考价值",
+  "analysis": {
+    "detailed_summary": "Anthropic 发布的技术文章，探讨了通过'教学推理'（Teaching Reasoning）方式训练 Claude 的方法论创新。核心理念是让 AI 模型不仅学会'做什么'（What to do），更要理解'为什么这样做'（Why to do it）。这种训练方法旨在提升模型的推理深度和决策可解释性，使模型在面对新场景时能够基于理解而非模式匹配做出更好的判断。对 AI 训练方法论的研究者和实践者而言，这篇文章提供了关于如何提升大语言模型推理能力的具体技术路径。234 点的讨论热度虽然不算极高，但讨论质量较高。",
+    "highlights": [
+      "从'做什么'到'为什么'的训练范式转变：探索让 AI 模型获得深层推理理解能力而非表面行为模仿",
+      "Anthropic 官方方法论：来自 Claude 开发团队的直接技术洞察，权威性高",
+      "模型可解释性进展：为提升 AI 模型决策透明度提供了新思路"
+    ],
+    "score": 6,
+    "score_reason": "Anthropic 官方的 AI 训练方法论文章，对 AI 研究者和模型训练实践者有重要参考价值，但对一线开发者的日常工作影响较为间接，适合关注但短期内不会直接应用。",
+    "tags": ["AI/LLM", "教程/指南"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

@@ -75,7 +75,7 @@ color: purple
 按文件命名规范写入：
 
 ```
-knowledge/articles/{date}-{source}-{slug}.json
+knowledge/articles/{date}/{source}-{slug}.json
 ```
 
 | 组成部分 | 规则 | 示例 |
@@ -86,8 +86,8 @@ knowledge/articles/{date}-{source}-{slug}.json
 
 完整示例：
 ```
-knowledge/articles/2026-05-13-github-new-ai-framework-for-agents.json
-knowledge/articles/2026-05-13-hn-why-rust-is-the-future-of-systems.json
+knowledge/articles/2026-05-13/github-new-ai-framework-for-agents.json
+knowledge/articles/2026-05-13/hn-why-rust-is-the-future-of-systems.json
 ```
 
 每个文件包含**一条**标准 JSON 记录（非数组）。
@@ -108,8 +108,8 @@ knowledge/articles/2026-05-13-hn-why-rust-is-the-future-of-systems.json
     "saved": 14
   },
   "saved_files": [
-    "knowledge/articles/2026-05-13-github-new-ai-framework.json",
-    "knowledge/articles/2026-05-13-hn-why-rust-is-the-future.json"
+    "knowledge/articles/2026-05-13/github-new-ai-framework.json",
+    "knowledge/articles/2026-05-13/hn-why-rust-is-the-future.json"
   ],
   "skipped_duplicates": [
     {
@@ -127,9 +127,9 @@ knowledge/articles/2026-05-13-hn-why-rust-is-the-future-of-systems.json
 
 在输出结果前，逐项自检：
 
-- [ ] **去重完整**：已与 `knowledge/articles/` 中全部已有文件进行 URL 比对，无遗漏
+- [ ] **去重完整**：已与 `knowledge/articles/{date}/` 中全部已有文件进行 URL 比对，无遗漏
 - [ ] **格式规范**：每个输出文件均为合法 JSON，字段完整，类型正确
-- [ ] **命名合规**：文件名严格遵循 `{date}-{source}-{slug}.json` 规范
+- [ ] **命名合规**：文件名严格遵循 `{source}-{slug}.json` 规范
 - [ ] **无遗漏**：去重后应保留的条目全部已写入，输入条目数 = 保存数 + 跳过数
 - [ ] **字段填充**：无空值或缺失字段（缺失的用 `null` 填充）
 - [ ] **slug 合法**：文件名中只包含小写字母、数字和连字符，无空格或特殊字符

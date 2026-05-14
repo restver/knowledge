@@ -1,0 +1,142 @@
+[
+  {
+    "title": "obra / superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github-trending",
+    "popularity": 3392,
+    "summary": "面向 AI 编码 Agent 的技能框架与软件开发方法论，提供经过实践验证的 Agent 技能模板，帮助开发者用规范化的方式组织 Agent 工作流，目前已获得 18.9 万 star，今日新增 1401 star"
+  },
+  {
+    "title": "Hmbown / DeepSeek-TUI",
+    "url": "https://github.com/Hmbown/DeepSeek-TUI",
+    "source": "github-trending",
+    "popularity": 5799,
+    "summary": "基于 DeepSeek 模型的终端编码 Agent 工具，用 Rust 编写，可在命令行界面中直接使用 DeepSeek 大模型进行代码编写和辅助开发，今日新增 5799 star，热度极高"
+  },
+  {
+    "title": "CloakHQ / CloakBrowser",
+    "url": "https://github.com/CloakHQ/CloakBrowser",
+    "source": "github-trending",
+    "popularity": 1835,
+    "summary": "隐身 Chromium 浏览器，通过源码级指纹补丁通过所有机器人检测测试（30/30 全部通过），可作为 Playwright 即插即用替代品，适用于 AI 爬虫和数据采集场景，今日新增 1835 star"
+  },
+  {
+    "title": "tinyhumansai / openhuman",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "source": "github-trending",
+    "popularity": 1696,
+    "summary": "开源的个人 AI 超级智能助手，注重隐私保护，架构简洁但功能极为强大，使用 Rust 编写，今日新增 1696 star"
+  },
+  {
+    "title": "rohitg00 / agentmemory",
+    "url": "https://github.com/rohitg00/agentmemory",
+    "source": "github-trending",
+    "popularity": 1379,
+    "summary": "基于真实世界基准测试排名第一的 AI 编码 Agent 持久化记忆方案，为编码 Agent 提供跨会话的上下文记忆能力，使用 TypeScript 编写，今日新增 1379 star"
+  },
+  {
+    "title": "github / spec-kit",
+    "url": "https://github.com/github/spec-kit",
+    "source": "github-trending",
+    "popularity": 1120,
+    "summary": "GitHub 官方推出的规格驱动开发（Spec-Driven Development）工具包，帮助开发者通过编写规格来驱动 AI 辅助开发流程，已获得 9.8 万 star，今日新增 1120 star"
+  },
+  {
+    "title": "yikart / AiToEarn",
+    "url": "https://github.com/yikart/AiToEarn",
+    "source": "github-trending",
+    "popularity": 981,
+    "summary": "用 AI 赚钱的开源工具集合，汇集多种利用 AI 技术实现盈利的项目和方法论，今日新增 981 star"
+  },
+  {
+    "title": "VectifyAI / PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "source": "github-trending",
+    "popularity": 943,
+    "summary": "面向无向量、基于推理的 RAG 的文档索引系统，颠覆传统向量检索方式，通过推理能力实现更精准的文档检索和知识提取，今日新增 943 star"
+  },
+  {
+    "title": "supertone-inc / supertonic",
+    "url": "https://github.com/supertone-inc/supertonic",
+    "source": "github-trending",
+    "popularity": 859,
+    "summary": "极速、本地运行的多语言文本转语音（TTS）引擎，通过 ONNX 实现原生运行，使用 Swift 编写，今日新增 859 star"
+  },
+  {
+    "title": "rtk-ai / rtk",
+    "url": "https://github.com/rtk-ai/rtk",
+    "source": "github-trending",
+    "popularity": 858,
+    "summary": "CLI 代理工具，可在常见开发命令中将 LLM token 消耗减少 60-90%，单 Rust 二进制文件，零依赖，今日新增 858 star"
+  },
+  {
+    "title": "millionco / react-doctor",
+    "url": "https://github.com/millionco/react-doctor",
+    "source": "github-trending",
+    "popularity": 604,
+    "summary": "用于检测 AI 编码 Agent 生成的 React 代码质量问题的工具，帮助开发者识别和修复 AI 生成代码中的常见缺陷，今日新增 604 star"
+  },
+  {
+    "title": "InsForge / InsForge",
+    "url": "https://github.com/InsForge/InsForge",
+    "source": "github-trending",
+    "popularity": 460,
+    "summary": "一站式开源后端平台，专为 Agent 编码设计，为编码 Agent 提供数据库、认证、存储、计算、托管和 AI 网关等全套基础设施，支持端到端全栈应用交付，今日新增 460 star"
+  },
+  {
+    "title": "HN: I moved my digital stack to Europe",
+    "url": "https://news.ycombinator.com/item?id=43857591",
+    "source": "hacker-news",
+    "popularity": 872,
+    "summary": "Monokai 创始人分享将整个数字技术栈从美国迁移到欧洲的经历，讨论数据主权、隐私保护和云服务商选择，引发社区关于数字主权和地缘政治风险的广泛讨论"
+  },
+  {
+    "title": "HN: Cloudflare to cut about 20% of its workforce",
+    "url": "https://news.ycombinator.com/item?id=43848261",
+    "source": "hacker-news",
+    "popularity": 1312,
+    "summary": "Cloudflare 宣布裁减约 20% 员工，引发社区对 CDN 行业竞争格局、AI 对基础设施公司影响以及科技公司裁员趋势的热议"
+  },
+  {
+    "title": "HN: Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+    "url": "https://news.ycombinator.com/item?id=43839562",
+    "source": "hacker-news",
+    "popularity": 634,
+    "summary": "将 Gemini 的工具调用能力蒸馏到仅 26M 参数的小模型中，展示了模型蒸馏在保持工具调用能力的同时大幅缩小模型规模的可行性，对边缘部署和成本优化意义重大"
+  },
+  {
+    "title": "HN: Leaving GitHub for Forgejo",
+    "url": "https://news.ycombinator.com/item?id=43855622",
+    "source": "hacker-news",
+    "popularity": 518,
+    "summary": "开发者分享从 GitHub 迁移到 Forgejo（开源 Git 托管平台）的原因和过程，讨论了 GitHub 近期策略变化、Copilot 引入对开发者体验的影响，以及自托管代码仓库的利弊"
+  },
+  {
+    "title": "HN: Linux gaming is faster because Windows APIs are becoming Linux kernel features",
+    "url": "https://news.ycombinator.com/item?id=43853041",
+    "source": "hacker-news",
+    "popularity": 474,
+    "summary": "分析 Linux 游戏性能优于 Windows 的原因：Windows 游戏 API 正在被直接集成到 Linux 内核中，使 Wine/Proton 兼容层性能逼近甚至超过原生 Windows，对游戏开发和系统架构有重要启示"
+  },
+  {
+    "title": "HN: Teaching Claude Why",
+    "url": "https://news.ycombinator.com/item?id=43842560",
+    "source": "hacker-news",
+    "popularity": 234,
+    "summary": "Anthropic 发布关于如何通过'教学推理'方式训练 Claude 的技术文章，探讨让 AI 模型理解'为什么'而不仅仅是'做什么'，对 AI 训练方法论和模型可解释性有重要参考价值"
+  },
+  {
+    "title": "HN: Can LLMs model real-world systems in TLA+?",
+    "url": "https://news.ycombinator.com/item?id=43849503",
+    "source": "hacker-news",
+    "popularity": 112,
+    "summary": "探讨 LLM 能否用 TLA+ 形式化语言对真实世界系统进行建模，评估了大语言模型在形式化验证和系统设计领域的潜力与局限"
+  },
+  {
+    "title": "HN: The context window has been shattered: Subquadratic debuts a 12M token window",
+    "url": "https://news.ycombinator.com/item?id=43857896",
+    "source": "hacker-news",
+    "popularity": 30,
+    "summary": "Subquadratic 公司推出 1200 万 token 上下文窗口技术，打破传统 Transformer 架构的上下文长度限制，对长文档处理、代码库级理解和多轮对话场景具有革命性意义"
+  }
+]

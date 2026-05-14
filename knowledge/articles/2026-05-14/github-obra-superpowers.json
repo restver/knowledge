@@ -1,0 +1,22 @@
+{
+  "title": "obra / superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "source": "github-trending",
+  "popularity": 3392,
+  "summary": "面向 AI 编码 Agent 的技能框架与软件开发方法论，提供经过实践验证的 Agent 技能模板，帮助开发者用规范化的方式组织 Agent 工作流，目前已获得 18.9 万 star，今日新增 1401 star",
+  "analysis": {
+    "detailed_summary": "Superpowers 是一个面向 AI 编码 Agent 的完整技能框架与软件开发方法论体系。它提供了一系列经过实践验证的 Agent 技能模板（Skills），覆盖了头脑风暴、测试驱动开发（TDD）、子 Agent 驱动开发、代码审查等核心开发环节。该框架支持 Claude Code、Codex CLI、Gemini CLI、Cursor、GitHub Copilot 等主流 AI 编码工具，采用 MIT 开源协议。其核心理念是将 AI 辅助开发从随意的提示词驱动转变为结构化的、可复用的技能流程，帮助团队建立统一的 Agent 工作规范。目前已获得 18.9K star，社区认可度极高。",
+    "highlights": [
+      "覆盖全开发流程的技能模板体系：从头脑风暴到代码审查，提供端到端的 Agent 工作流模板",
+      "跨平台兼容性：同时支持 Claude Code、Codex CLI、Gemini CLI、Cursor、GitHub Copilot 五大主流 AI 编码工具",
+      "社区热度极高：18.9K star，今日新增 1401 star，反映出 AI Agent 开发方法论正在成为行业刚需"
+    ],
+    "score": 9,
+    "score_reason": "作为 AI 编码 Agent 方法论层面的基础设施项目，填补了 Agent 工作流标准化的空白，跨工具兼容性使其具备成为行业标准方案的潜力，对 AI 辅助开发的工作方式具有颠覆性影响。",
+    "tags": ["AI/LLM", "开源工具", "架构设计", "新发布"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

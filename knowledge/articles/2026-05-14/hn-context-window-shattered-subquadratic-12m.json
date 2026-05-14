@@ -1,0 +1,22 @@
+{
+  "title": "HN: The context window has been shattered: Subquadratic debuts a 12M token window",
+  "url": "https://news.ycombinator.com/item?id=43857896",
+  "source": "hacker-news",
+  "popularity": 30,
+  "summary": "Subquadratic 公司推出 1200 万 token 上下文窗口技术，打破传统 Transformer 架构的上下文长度限制，对长文档处理、代码库级理解和多轮对话场景具有革命性意义",
+  "analysis": {
+    "detailed_summary": "Subquadratic 公司宣布实现了 1200 万（12M）token 的上下文窗口，远超当前主流模型的上下文长度（通常在 128K-2M 范围）。'Subquadratic'（次二次）这一名称暗示其采用了超越传统 Transformer 的二次注意力复杂度的架构，可能使用了线性注意力、状态空间模型（如 Mamba）或其他次二次复杂度的序列建模方法。如果这一技术成果可靠，它将意味着：完整代码库级别的上下文理解成为可能、超长文档无需分段即可一次性处理、长对话历史无需摘要或截断。30 点热度较低，可能因为信息较新尚未充分传播。",
+    "highlights": [
+      "1200 万 token 上下文：比当前主流模型高出数倍至数十倍，接近'无限上下文'的实用边界",
+      "次二次复杂度架构：暗示突破了 Transformer 的 O(n^2) 注意力瓶颈，可能采用新型序列建模方法",
+      "代码库级理解成为可能：12M token 约等于数百万行代码，可实现整个代码库的一次性完整理解"
+    ],
+    "score": 7,
+    "score_reason": "1200 万 token 的上下文窗口如果可靠且可实用化，将对长上下文应用场景（代码库分析、长文档处理）产生重大影响，但目前热度较低（30 点），信息的可靠性和可用性需要进一步验证。",
+    "tags": ["AI/LLM", "新发布", "架构设计", "性能优化"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

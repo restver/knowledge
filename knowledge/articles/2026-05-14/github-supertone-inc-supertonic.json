@@ -1,0 +1,22 @@
+{
+  "title": "supertone-inc / supertonic",
+  "url": "https://github.com/supertone-inc/supertonic",
+  "source": "github-trending",
+  "popularity": 859,
+  "summary": "极速、本地运行的多语言文本转语音（TTS）引擎，通过 ONNX 实现原生运行，使用 Swift 编写，今日新增 859 star",
+  "analysis": {
+    "detailed_summary": "Supertonic 是一款面向本地运行的多语言文本转语音（TTS）引擎，通过 ONNX Runtime 实现跨平台原生运行。模型参数量约 99M，支持 31 种语言，能够在树莓派等资源受限设备上运行。项目提供了 Python、JavaScript、C++、Java、Go、Swift、Rust 和 iOS 等多语言的示例代码和绑定。代码采用 MIT 协议开源，模型采用 OpenRAIL-M 协议。其核心优势在于将高质量 TTS 能力带到边缘设备，无需依赖云端 API，适合对延迟和隐私有严格要求的应用场景。",
+    "highlights": [
+      "99M 参数即可支持 31 种语言：模型效率极高，在极小参数量下实现了广泛的语言覆盖",
+      "边缘设备可用：可在树莓派上运行，适合嵌入式和 IoT 场景的语音合成需求",
+      "全语言 SDK 支持：覆盖 Python/JS/C++/Java/Go/Swift/Rust/iOS 八大平台，集成门槛极低"
+    ],
+    "score": 7,
+    "score_reason": "在本地 TTS 领域提供了实用且高效的解决方案，99M 参数支持 31 种语言的效率表现突出，多语言 SDK 覆盖全面，可直接应用于需要语音合成的开发场景中。",
+    "tags": ["AI/LLM", "开源工具", "新发布", "移动端"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

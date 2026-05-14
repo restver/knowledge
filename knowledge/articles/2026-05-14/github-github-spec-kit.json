@@ -1,0 +1,22 @@
+{
+  "title": "github / spec-kit",
+  "url": "https://github.com/github/spec-kit",
+  "source": "github-trending",
+  "popularity": 1120,
+  "summary": "GitHub 官方推出的规格驱动开发（Spec-Driven Development）工具包，帮助开发者通过编写规格来驱动 AI 辅助开发流程，已获得 9.8 万 star，今日新增 1120 star",
+  "analysis": {
+    "detailed_summary": "Spec-Kit 是 GitHub 官方推出的规格驱动开发（Spec-Driven Development）工具包，代表了 AI 辅助开发方法论的重大转变。其核心工作流为：Constitution（项目规范）-> Specify（规格定义）-> Plan（计划制定）-> Tasks（任务拆分）-> Implement（实现编码）。该工具提供了命令行工具 `specify`，已集成 30+ 个 AI Agent 工具，并拥有 80+ 个社区扩展。核心理念是先定义清楚'要做什么'（规格），再让 AI Agent 按'怎么做'（计划与任务）执行，从根本上提高 AI 生成代码的质量和一致性。MIT 开源协议，已获得 9.8K star。",
+    "highlights": [
+      "GitHub 官方背书：作为全球最大代码托管平台的官方工具，具备成为 AI 开发标准的潜力",
+      "Spec-Driven 工作流：Constitution -> Specify -> Plan -> Tasks -> Implement 五步法，为 AI 编码建立了可追溯的质量保证体系",
+      "生态丰富：30+ AI Agent 集成、80+ 社区扩展，已形成可观的工具生态"
+    ],
+    "score": 9,
+    "score_reason": "GitHub 官方推出的 AI 开发方法论工具，规格驱动开发的理念可能显著改变 AI 辅助开发的工作方式，9.8K star 和 30+ Agent 集成说明生态已初步成熟，具备改变行业格局的潜力。",
+    "tags": ["AI/LLM", "开源工具", "架构设计", "新发布"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

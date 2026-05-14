@@ -1,0 +1,22 @@
+{
+  "title": "HN: Linux gaming is faster because Windows APIs are becoming Linux kernel features",
+  "url": "https://news.ycombinator.com/item?id=43853041",
+  "source": "hacker-news",
+  "popularity": 474,
+  "summary": "分析 Linux 游戏性能优于 Windows 的原因：Windows 游戏 API 正在被直接集成到 Linux 内核中，使 Wine/Proton 兼容层性能逼近甚至超过原生 Windows，对游戏开发和系统架构有重要启示",
+  "analysis": {
+    "detailed_summary": "这篇技术分析文章深入探讨了 Linux 游戏性能在某些场景下优于 Windows 的根本原因：Windows 游戏 API（如 DirectX 相关接口）正在被直接集成到 Linux 内核中，使得 Wine/Proton 兼容层在执行 Windows 游戏时不再是纯软件模拟，而是越来越接近原生内核级支持。这一趋势的技术意义在于：原本被视为'兼容层'的方案正在演变为'原生实现'，模糊了'原生'与'兼容'的界限。这对系统架构设计的启示是：接口兼容不一定需要通过软件层翻译实现，内核级原生支持可以带来更好的性能。",
+    "highlights": [
+      "Windows API 进入 Linux 内核：DirectX 等 Windows 游戏 API 被直接实现在 Linux 内核层面，改变了兼容层的性能表现",
+      "兼容层性能超越原生：Wine/Proton 在部分场景下性能已超过 Windows 原生执行，打破了'兼容必然有损耗'的传统认知",
+      "架构设计启示：接口兼容可以通过内核级原生实现而非软件翻译层，对跨平台架构设计有参考意义"
+    ],
+    "score": 6,
+    "score_reason": "提供了关于兼容层架构优化的深度技术洞察，对系统级开发和跨平台设计有参考价值，但对大多数应用层开发者的日常工作影响有限。",
+    "tags": ["性能优化", "架构设计", "开源工具"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

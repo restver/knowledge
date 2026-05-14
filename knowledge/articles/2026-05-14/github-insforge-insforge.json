@@ -1,0 +1,22 @@
+{
+  "title": "InsForge / InsForge",
+  "url": "https://github.com/InsForge/InsForge",
+  "source": "github-trending",
+  "popularity": 460,
+  "summary": "一站式开源后端平台，专为 Agent 编码设计，为编码 Agent 提供数据库、认证、存储、计算、托管和 AI 网关等全套基础设施，支持端到端全栈应用交付，今日新增 460 star",
+  "analysis": {
+    "detailed_summary": "InsForge 是一个专为 Agent 编码（Agentic Coding）场景设计的一站式开源后端平台。它为 AI 编码 Agent 提供全套后端基础设施，包括：认证系统、PostgreSQL 数据库、S3 兼容存储、Edge Functions 计算引擎、模型网关（Model Gateway）、容器化计算和部署托管。通过 MCP（Model Context Protocol）Server 接口，AI 编码 Agent 可以直接调用这些后端服务，实现从代码生成到应用部署的端到端全栈交付。支持 Docker Compose 自托管和云端两种部署模式，采用 Apache 2.0 开源协议。",
+    "highlights": [
+      "Agent 原生后端平台：通过 MCP Server 接口让 AI Agent 直接调用后端服务，实现 Agent 驱动的全栈开发",
+      "全栈基础设施覆盖：认证/数据库/存储/计算/网关/托管一站式提供，免去 Agent 编码中的后端拼装",
+      "Apache 2.0 开源自托管：企业可完全控制数据和基础设施，适合对数据安全有要求的场景"
+    ],
+    "score": 7,
+    "score_reason": "为 AI 编码 Agent 提供了完整的后端基础设施支撑，MCP Server 接口设计使 Agent 能直接操作后端服务，对 AI 全栈开发场景有直接帮助，但项目相对较新，生产稳定性有待验证。",
+    "tags": ["AI/LLM", "开源工具", "架构设计", "后端"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

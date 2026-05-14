@@ -109,6 +109,15 @@ allowed-tools:
 ]
 ```
 
+### 第 5 步：输出 JSON
+
+将结果写入文件：
+
+```
+knowledge/analyzed/github-trending-YYYY-MM-DD.json
+```
+其中 `YYYY-MM-DD` 为采集当天的日期。
+
 ## 注意事项
 
 - 分析前确认 `knowledge/raw/` 中存在有效的采集文件，若目录为空则提示用户先执行 `/github-trending`

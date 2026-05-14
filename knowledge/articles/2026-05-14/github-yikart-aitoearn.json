@@ -1,0 +1,21 @@
+{
+  "title": "yikart / AiToEarn",
+  "url": "https://github.com/yikart/AiToEarn",
+  "source": "github-trending",
+  "popularity": 981,
+  "summary": "用 AI 赚钱的开源工具集合，汇集多种利用 AI 技术实现盈利的项目和方法论，今日新增 981 star",
+  "analysis": {
+    "detailed_summary": "AiToEarn 是一个开源的 AI 变现工具集合，汇集了多种利用 AI 技术实现盈利的项目方案和方法论。该项目旨在帮助开发者和创业者发现、理解和实践 AI 技术的商业化应用路径。虽然具体工具列表和商业模式细节需要进一步了解，但单日 981 star 的热度表明社区对 AI 商业化方向的高度关注。这类项目通常涵盖自动化内容生成、AI SaaS 构建、AI Agent 服务化等热门赛道。",
+    "highlights": [
+      "AI 商业化合集：系统性整理 AI 变现路径，降低开发者进入 AI 创业的认知门槛",
+      "单日 981 star：反映出社区对 AI 变现实际路径的强烈需求"
+    ],
+    "score": 5,
+    "score_reason": "作为信息聚合类项目，其价值主要在于降低信息检索成本，但技术深度有限，实际变现效果取决于使用者自身执行力和商业判断，适合了解但不具备直接技术帮助。",
+    "tags": ["AI/LLM", "开源工具", "行业动态"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

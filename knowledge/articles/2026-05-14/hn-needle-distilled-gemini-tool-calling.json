@@ -1,0 +1,22 @@
+{
+  "title": "HN: Show HN: Needle: We Distilled Gemini Tool Calling into a 26M Model",
+  "url": "https://news.ycombinator.com/item?id=43839562",
+  "source": "hacker-news",
+  "popularity": 634,
+  "summary": "将 Gemini 的工具调用能力蒸馏到仅 26M 参数的小模型中，展示了模型蒸馏在保持工具调用能力的同时大幅缩小模型规模的可行性，对边缘部署和成本优化意义重大",
+  "analysis": {
+    "detailed_summary": "Needle 项目成功将 Google Gemini 的工具调用（Tool Calling / Function Calling）能力蒸馏到仅 26M 参数的小模型中。这一成果具有重要的技术和工程意义：证明了工具调用这一复杂能力可以通过蒸馏技术有效迁移到极小规模的模型中。对于边缘设备部署、嵌入式 AI 应用和大规模低成本推理场景，这意味着原本需要依赖大型云端模型的功能可以在本地以极低成本运行。26M 参数的模型在消费级硬件上的推理延迟和资源消耗都极为可控，为 AI Agent 在资源受限环境下的部署打开了新的可能性。",
+    "highlights": [
+      "26M 参数实现工具调用：将通常需要数十亿参数才能实现的能力压缩到百万级参数，蒸馏效率惊人",
+      "边缘部署可行性：26M 参数可在手机、IoT 等资源受限设备上运行，无需云端 API 调用",
+      "成本优化潜力：相比调用大型云端模型的 API，本地运行 26M 模型的成本几乎可以忽略不计"
+    ],
+    "score": 8,
+    "score_reason": "26M 参数实现工具调用的蒸馏成果在模型压缩领域具有突破性意义，对 AI Agent 在边缘设备和成本敏感场景中的部署有直接的实际价值，技术影响面广。",
+    "tags": ["AI/LLM", "架构设计", "性能优化"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "tinyhumansai / openhuman",
+  "url": "https://github.com/tinyhumansai/openhuman",
+  "source": "github-trending",
+  "popularity": 1696,
+  "summary": "开源的个人 AI 超级智能助手，注重隐私保护，架构简洁但功能极为强大，使用 Rust 编写，今日新增 1696 star",
+  "analysis": {
+    "detailed_summary": "OpenHuman 是一款开源的个人 AI 超级智能助手，强调隐私保护和本地化运行。基于 Rust 编写，采用 Tauri/CEF 框架构建桌面应用。核心特性包括：支持 118+ 个第三方服务集成，采用 Memory Tree 结合 Obsidian wiki 的创新记忆架构实现持久化上下文管理，内置 TokenJuice 压缩技术优化 token 使用效率，支持每 20 分钟自动获取最新信息。项目目前处于早期 Beta 阶段（v0.1.1），采用 GNU 开源协议。其定位是成为个人知识管理和智能助手的一站式解决方案，所有数据本地存储确保隐私安全。",
+    "highlights": [
+      "118+ 第三方服务集成：覆盖范围极广的生态整合，从日历、邮件到开发工具全面接入",
+      "Memory Tree + Obsidian wiki 记忆架构：创新性的持久化记忆方案，结合 Obsidian 生态实现知识管理",
+      "本地化隐私优先：所有数据本地存储，Rust + Tauri 架构保证安全性和轻量性"
+    ],
+    "score": 7,
+    "score_reason": "作为个人 AI 助手，118+ 集成和 Memory Tree 架构具有创新性，但项目处于早期 Beta 阶段（v0.1.1），稳定性和功能成熟度有待验证，适合关注但需谨慎采用。",
+    "tags": ["AI/LLM", "开源工具", "架构设计", "新发布"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}

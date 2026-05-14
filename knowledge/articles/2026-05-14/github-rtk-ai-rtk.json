@@ -1,0 +1,22 @@
+{
+  "title": "rtk-ai / rtk",
+  "url": "https://github.com/rtk-ai/rtk",
+  "source": "github-trending",
+  "popularity": 858,
+  "summary": "CLI 代理工具，可在常见开发命令中将 LLM token 消耗减少 60-90%，单 Rust 二进制文件，零依赖，今日新增 858 star",
+  "analysis": {
+    "detailed_summary": "RTK 是一个 CLI 代理工具，核心功能是在常用开发命令（如代码审查、文档生成、测试编写等）中优化 LLM 的 token 使用，宣称可减少 60-90% 的 token 消耗。该工具使用 Rust 编写，编译为单一二进制文件，零外部依赖，部署和使用极为简便。在 LLM API 调用成本仍然较高的背景下，此类 token 优化工具对于频繁使用 AI 辅助开发的团队具有显著的降本价值。其工作原理可能涉及智能上下文压缩、请求合并、缓存策略等优化手段。",
+    "highlights": [
+      "60-90% token 消耗削减：若实际效果达标称，可大幅降低 AI 辅助开发的 API 成本",
+      "零依赖单二进制：Rust 编写，部署无摩擦，可作为开发工具链的无缝补充",
+      "CLI 代理模式：无需改变现有工作流，透明地插入到开发命令和 LLM 调用之间"
+    ],
+    "score": 7,
+    "score_reason": "60-90% 的 token 优化幅度对高频使用 LLM 的开发团队有直接的经济价值，零依赖单二进制的设计理念降低了采用门槛，但实际效果需要在不同场景中验证。",
+    "tags": ["AI/LLM", "开源工具", "新发布", "性能优化"]
+  },
+  "metadata": {
+    "collected_at": "2026-05-14",
+    "analyzer_version": "1.0"
+  }
+}
