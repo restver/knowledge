@@ -1,0 +1,107 @@
+[
+  {
+    "title": "manaflow-ai / cmux",
+    "url": "https://github.com/manaflow-ai/cmux",
+    "source": "github-trending",
+    "popularity": 16458,
+    "summary": "基于 Ghostty 的 macOS 终端，专为 AI 编码 Agent 设计，支持垂直标签页和通知功能，使用 Swift 编写，今日新增 96 star"
+  },
+  {
+    "title": "steipete / CodexBar",
+    "url": "https://github.com/steipete/CodexBar",
+    "source": "github-trending",
+    "popularity": 11828,
+    "summary": "macOS 菜单栏应用，实时显示 OpenAI Codex 和 Claude Code 的用量统计，无需登录即可查看，使用 Swift 编写，今日新增 57 star"
+  },
+  {
+    "title": "argmaxinc / argmax-oss-swift",
+    "url": "https://github.com/argmaxinc/argmax-oss-swift",
+    "source": "github-trending",
+    "popularity": 6099,
+    "summary": "Apple Silicon 端侧语音 AI 工具包，集成 Whisper 语音识别、WhisperKit、Qwen3-TTS 文本转语音、说话人分离等功能，支持 iOS 和 macOS，是 iOS 端侧 AI 推理的重要基础设施"
+  },
+  {
+    "title": "github / CopilotForXcode",
+    "url": "https://github.com/github/CopilotForXcode",
+    "source": "github-trending",
+    "popularity": 6074,
+    "summary": "GitHub 官方推出的 Xcode AI 编码助手，支持 Swift、Objective-C 和 SwiftUI，为 iOS/macOS 开发者提供智能代码补全和辅助开发功能"
+  },
+  {
+    "title": "Swift-AI / Swift-AI",
+    "url": "https://github.com/Swift-AI/Swift-AI",
+    "source": "github-trending",
+    "popularity": 6044,
+    "summary": "Swift 机器学习库，提供深度学习、机器学习和 OCR 功能，专为 iOS 和 macOS 平台设计的 AI 基础库"
+  },
+  {
+    "title": "Arthur-Ficial / apfel",
+    "url": "https://github.com/Arthur-Ficial/apfel",
+    "source": "github-trending",
+    "popularity": 5338,
+    "summary": "通过 Apple Intelligence 实现完全端侧运行的 AI 工具，提供 CLI 命令行、OpenAI 兼容服务器和交互式聊天三种模式，无需 API Key、无需云端、无需下载模型，基于 macOS 26 Foundation Models 框架"
+  },
+  {
+    "title": "stonerl / Thaw",
+    "url": "https://github.com/stonerl/Thaw",
+    "source": "github-trending",
+    "popularity": 5204,
+    "summary": "macOS 26 的菜单栏管理器，使用 Swift 和 SwiftUI 构建，支持新版 macOS 系统的菜单栏自定义，今日新增 56 star"
+  },
+  {
+    "title": "nguyenphutrong / quotio",
+    "url": "https://github.com/nguyenphutrong/quotio",
+    "source": "github-trending",
+    "popularity": 4381,
+    "summary": "macOS 原生菜单栏应用，统一管理 Claude、Gemini、OpenAI、Qwen 等 AI 订阅，提供实时配额跟踪和智能故障转移，专为 AI 编码工具设计"
+  },
+  {
+    "title": "signerlabs / ShipSwift",
+    "url": "https://github.com/signerlabs/ShipSwift",
+    "source": "github-trending",
+    "popularity": 1389,
+    "summary": "AI 原生 SwiftUI 组件库，提供全栈开发方案，支持通过 MCP 协议即时访问，为 AI 辅助 iOS 开发提供即用型 UI 组件"
+  },
+  {
+    "title": "TypeWhisper / typewhisper-mac",
+    "url": "https://github.com/TypeWhisper/typewhisper-mac",
+    "source": "github-trending",
+    "popularity": 1166,
+    "summary": "macOS 端侧语音转文本工具，基于 WhisperKit 实现完全本地运行，注重隐私保护，可选云端增强，使用 Swift 和 SwiftUI 构建"
+  },
+  {
+    "title": "kellyvv / PhoneClaw",
+    "url": "https://github.com/kellyvv/PhoneClaw",
+    "source": "github-trending",
+    "popularity": 830,
+    "summary": "基于 Gemma 4 模型的手机端侧 AI Agent，在设备本地运行，实现智能手机操作自动化，使用 Swift 编写"
+  },
+  {
+    "title": "AvdLee / RocketSimApp",
+    "url": "https://github.com/AvdLee/RocketSimApp",
+    "source": "github-trending",
+    "popularity": 739,
+    "summary": "Xcode iOS 模拟器的 30+ 工具集，支持测试、调试、网络监控和 AI Agent 自动化，通过 RocketSim CLI 实现，被 80k+ 开发者使用"
+  },
+  {
+    "title": "christopherkarani / Wax",
+    "url": "https://github.com/christopherkarani/Wax",
+    "source": "github-trending",
+    "popularity": 732,
+    "summary": "单文件 AI Agent 记忆层，在 Apple Silicon 上实现亚毫秒级 RAG，Metal 优化端侧运行，无服务器无 API，纯 Swift 实现，支持向量数据库和 MCP"
+  },
+  {
+    "title": "soniqo / speech-swift",
+    "url": "https://github.com/soniqo/speech-swift",
+    "source": "github-trending",
+    "popularity": 719,
+    "summary": "Apple Silicon AI 语音工具包，集成 ASR、TTS、语音到语音、VAD 和说话人分离功能，基于 MLX 和 CoreML，支持 iOS 和 macOS"
+  },
+  {
+    "title": "jamesrochabrun / SwiftOpenAI",
+    "url": "https://github.com/jamesrochabrun/SwiftOpenAI",
+    "source": "github-trending",
+    "popularity": 652,
+    "summary": "最完整的开源 Swift OpenAI API 封装库，支持 iOS 和 macOS 平台，为 Swift 开发者提供 ChatGPT API 的便捷接入"
+  }
+]

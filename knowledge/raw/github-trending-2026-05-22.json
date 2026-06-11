@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Hmbown/DeepSeek-TUI",
+    "url": "https://github.com/Hmbown/DeepSeek-TUI",
+    "source": "github-trending",
+    "popularity": 5799,
+    "summary": "运行在终端中的 DeepSeek 模型编码代理工具，基于 Rust 构建，支持直接在命令行中与 DeepSeek 大模型交互进行代码编写、编辑和调试，提供流畅的 TUI 体验。"
+  },
+  {
+    "title": "colbymchenry/codegraph",
+    "url": "https://github.com/colbymchenry/codegraph",
+    "source": "github-trending",
+    "popularity": 4294,
+    "summary": "为 Claude Code、Codex、Cursor 等编码代理预构建的代码知识图谱工具，通过本地索引减少 token 消耗和工具调用次数，提升 AI 编码效率，100% 本地运行。"
+  },
+  {
+    "title": "multica-ai/andrej-karpathy-skills",
+    "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "source": "github-trending",
+    "popularity": 2614,
+    "summary": "基于 Andrej Karpathy 对 LLM 编程陷阱的观察，提炼而成的 Claude Code 行为优化 CLAUDE.md 配置文件，帮助 AI 编码代理避免常见大模型编码错误。"
+  },
+  {
+    "title": "Imbad0202/academic-research-skills",
+    "url": "https://github.com/Imbad0202/academic-research-skills",
+    "source": "github-trending",
+    "popularity": 2579,
+    "summary": "面向 Claude Code 的学术研究技能套件，覆盖从文献调研、论文撰写、同行评审到修改定稿的完整学术研究工作流，利用 AI 代理加速科研过程。"
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github-trending",
+    "popularity": 1576,
+    "summary": "面向 AI 编码代理的技能框架与软件开发方法论，提供可复用的代理技能体系和工作流，帮助开发者构建更可靠的 AI 驱动软件开发流程。"
+  },
+  {
+    "title": "farion1231/cc-switch",
+    "url": "https://github.com/farion1231/cc-switch",
+    "source": "github-trending",
+    "popularity": 1282,
+    "summary": "跨平台桌面一体化工具，支持 Claude Code、Codex、OpenCode、Gemini CLI 等多种 AI 编码代理的集中管理与切换，基于 Rust 和 Tauri v2 构建。"
+  },
+  {
+    "title": "anthropics/financial-services",
+    "url": "https://github.com/anthropics/financial-services",
+    "source": "github-trending",
+    "popularity": 1343,
+    "summary": "Anthropic 官方推出的金融行业 AI 应用示例项目，展示如何将 Claude 大模型能力应用于金融服务场景，包括合规分析、风险评估和智能报告生成等用例。"
+  },
+  {
+    "title": "rohitg00/ai-engineering-from-scratch",
+    "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+    "source": "github-trending",
+    "popularity": 1333,
+    "summary": "从零学习 AI 工程的实战项目，涵盖 LLM 原理、RAG 构建、Agent 开发等核心内容，以动手实践为主线，帮助开发者系统掌握 AI 应用开发技能。"
+  },
+  {
+    "title": "VectifyAI/PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "source": "github-trending",
+    "popularity": 943,
+    "summary": "面向文档的无向量索引方案，基于推理而非传统向量检索实现 RAG，提供更精准的文档理解与问答能力，是对传统向量 RAG 方案的革新性替代。"
+  },
+  {
+    "title": "rtk-ai/rtk",
+    "url": "https://github.com/rtk-ai/rtk",
+    "source": "github-trending",
+    "popularity": 858,
+    "summary": "CLI 代理工具，可将常用开发命令的 LLM token 消耗降低 60-90%。采用单个 Rust 二进制文件，零外部依赖，通过智能压缩和缓存优化 AI 编码效率。"
+  },
+  {
+    "title": "anthropics/claude-plugins-official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "source": "github-trending",
+    "popularity": 682,
+    "summary": "Anthropic 官方维护的高质量 Claude Code 插件目录，汇集社区和官方精选的 Claude 代码代理扩展插件，帮助用户快速增强 Claude Code 的功能。"
+  },
+  {
+    "title": "z-lab/dflash",
+    "url": "https://github.com/z-lab/dflash",
+    "source": "github-trending",
+    "popularity": 671,
+    "summary": "DFlash 是一种面向 Flash Speculative Decoding 的块扩散加速方法，通过改进推测解码策略显著提升 LLM 推理速度，属于大模型推理优化领域的前沿研究。"
+  },
+  {
+    "title": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "source": "github-trending",
+    "popularity": 656,
+    "summary": "将任意软件转化为 Agent 原生 CLI 接口的框架，使 AI 代理能够直接调用和操控各类软件工具，推动软件生态的 Agent 化，来自香港大学数据科学实验室。"
+  },
+  {
+    "title": "cheahjs/free-llm-api-resources",
+    "url": "https://github.com/cheahjs/free-llm-api-resources",
+    "source": "github-trending",
+    "popularity": 564,
+    "summary": "汇总免费 LLM API 推理资源的列表，整理了可通过 API 访问的各类免费大模型推理服务，方便开发者快速找到可用的 LLM API 资源进行测试和开发。"
+  },
+  {
+    "title": "LearningCircuit/local-deep-research",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "source": "github-trending",
+    "popularity": 559,
+    "summary": "本地深度研究工具，支持所有主流本地和云端 LLM，集成 arXiv、PubMed 等 10 余种搜索引擎，可对私有文档进行本地加密检索研究，在 SimpleQA 基准上达到约 95% 准确率。"
+  },
+  {
+    "title": "can1357/oh-my-pi",
+    "url": "https://github.com/can1357/oh-my-pi",
+    "source": "github-trending",
+    "popularity": 500,
+    "summary": "终端 AI 编码代理，支持哈希锚定编辑、优化工具链、LSP 集成、浏览器控制和子代理等高级功能，提供轻量高效的命令行 AI 编程体验。"
+  },
+  {
+    "title": "multica-ai/multica",
+    "url": "https://github.com/multica-ai/multica",
+    "source": "github-trending",
+    "popularity": 534,
+    "summary": "开源托管式 AI 代理平台，可将编码代理转化为团队协作成员，支持任务分配、进度追踪和技能积累，帮助开发团队高效利用 AI 代理完成日常开发工作。"
+  },
+  {
+    "title": "antoinezambelli/forge",
+    "url": "https://github.com/antoinezambelli/forge",
+    "source": "github-trending",
+    "popularity": 398,
+    "summary": "Python 框架，用于构建自托管的 LLM 工具调用和多步骤代理工作流，支持函数调用编排、多轮对话和复杂任务链，适合需要私有化部署的 AI 应用场景。"
+  },
+  {
+    "title": "aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "source": "github-trending",
+    "popularity": 390,
+    "summary": "开源可扩展的 AI 代理框架，超越简单代码建议，支持安装、执行、编辑和测试等完整开发操作，可对接任意 LLM 模型，适合构建自主化编程工作流。"
+  },
+  {
+    "title": "shareAI-lab/learn-claude-code",
+    "url": "https://github.com/shareAI-lab/learn-claude-code",
+    "source": "github-trending",
+    "popularity": 317,
+    "summary": "从零构建类 Claude Code 的 Agent 编排框架教学项目，以 Bash 为核心，手把手实现一个微型 AI 编码代理，帮助开发者理解 AI 编码工具的底层原理。"
+  }
+]

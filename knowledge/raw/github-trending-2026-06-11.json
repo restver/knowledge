@@ -1,0 +1,142 @@
+[
+  {
+    "title": "mvanhorn/last30days-skill",
+    "url": "https://github.com/mvanhorn/last30days-skill",
+    "source": "github-trending",
+    "popularity": 3558,
+    "summary": "一款 AI Agent 技能插件，能跨 Reddit、X、YouTube、HN、Polymarket 及全网自动研究任意主题，并合成为有据可查的综合摘要，适用于信息搜集与趋势分析场景。"
+  },
+  {
+    "title": "RyanCodrai/turbovec",
+    "url": "https://github.com/RyanCodrai/turbovec",
+    "source": "github-trending",
+    "popularity": 1729,
+    "summary": "基于 TurboQuant 构建的向量索引库，使用 Rust 编写核心引擎并提供 Python 绑定，专注于高效的向量检索，适用于 RAG、语义搜索等 AI 应用场景。"
+  },
+  {
+    "title": "harry0703/MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "source": "github-trending",
+    "popularity": 1389,
+    "summary": "利用 AI 大模型一键生成高清短视频的工具，支持脚本生成、配音、字幕、素材匹配等全流程自动化，适用于内容创作者快速批量生产视频。"
+  },
+  {
+    "title": "farion1231/cc-switch",
+    "url": "https://github.com/farion1231/cc-switch",
+    "source": "github-trending",
+    "popularity": 1320,
+    "summary": "一款跨平台桌面全能助手，支持在 Claude Code、Codex、OpenCode、OpenClaw、Gemini CLI、Hermes Agent 等多种 AI 编码工具间快速切换和管理，提升开发者多工具协作效率。"
+  },
+  {
+    "title": "roboflow/supervision",
+    "url": "https://github.com/roboflow/supervision",
+    "source": "github-trending",
+    "popularity": 1288,
+    "summary": "一款可复用的计算机视觉工具库，提供目标检测、跟踪、标注等常见 CV 任务的通用工具函数，支持多种主流模型输出格式，大幅简化视觉 AI 应用的开发流程。"
+  },
+  {
+    "title": "obra/superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "source": "github-trending",
+    "popularity": 1104,
+    "summary": "一个面向 AI 编码 Agent 的技能框架与软件开发方法论，提供生产级的工程化技能定义，帮助开发者系统性地提升 AI 辅助编程的效率与质量，已在社区获得广泛认可。"
+  },
+  {
+    "title": "lfnovo/open-notebook",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "source": "github-trending",
+    "popularity": 865,
+    "summary": "Google NotebookLM 的开源替代方案，提供更灵活的功能和自定义选项，支持文档上传、AI 摘要生成、知识问答等，适合个人和团队构建私有化知识库。"
+  },
+  {
+    "title": "addyosmani/agent-skills",
+    "url": "https://github.com/addyosmani/agent-skills",
+    "source": "github-trending",
+    "popularity": 821,
+    "summary": "由 Addy Osmani 维护的生产级 AI 编码 Agent 工程技能集合，涵盖代码审查、性能优化、架构设计等最佳实践，帮助开发者充分发挥 AI 辅助编程的潜力。"
+  },
+  {
+    "title": "yikart/AiToEarn",
+    "url": "https://github.com/yikart/AiToEarn",
+    "source": "github-trending",
+    "popularity": 786,
+    "summary": "一个利用 AI 技术实现自动化赚钱的开源项目，集成了多种 AI 能力和商业场景，探索 AI Agent 在内容创作、数据分析、自动化运营等领域的变现路径。"
+  },
+  {
+    "title": "Panniantong/Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "source": "github-trending",
+    "popularity": 679,
+    "summary": "为 AI Agent 提供全网信息获取能力的工具，支持读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台，零 API 费用，一条命令即可使用。"
+  },
+  {
+    "title": "CopilotKit/CopilotKit",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "source": "github-trending",
+    "popularity": 378,
+    "summary": "面向 Agent 和生成式 UI 的前端技术栈，支持 React、Angular、移动端、Slack 等多平台，提出了 AG-UI Protocol，为 AI 应用的交互界面提供标准化解决方案。"
+  },
+  {
+    "title": "google/skills",
+    "url": "https://github.com/google/skills",
+    "source": "github-trending",
+    "popularity": 461,
+    "summary": "Google 官方发布的面向其产品和技术的 AI Agent 技能集合，涵盖 Gemini API、Google Cloud 等场景，为开发者提供标准化技能定义和使用范例。"
+  },
+  {
+    "title": "openai/codex",
+    "url": "https://github.com/openai/codex",
+    "source": "github-trending",
+    "popularity": 342,
+    "summary": "OpenAI 官方推出的轻量级终端编码 Agent，使用 Rust 编写，能在终端中自主完成代码编写、修改和调试任务，支持多种编程语言和项目类型。"
+  },
+  {
+    "title": "anthropics/knowledge-work-plugins",
+    "url": "https://github.com/anthropics/knowledge-work-plugins",
+    "source": "github-trending",
+    "popularity": 217,
+    "summary": "Anthropic 官方开源的知识工作者插件仓库，主要为 Claude Cowork 场景设计，提供文档处理、信息整理、工作流自动化等插件，提升知识管理效率。"
+  },
+  {
+    "title": "shareAI-lab/learn-claude-code",
+    "url": "https://github.com/shareAI-lab/learn-claude-code",
+    "source": "github-trending",
+    "popularity": 230,
+    "summary": "从零到一构建类 Claude Code 的 Agent 框架教程，核心理念是 Bash is all you need，通过极简方式实现 AI 编码助手，帮助开发者理解 Agent 编程的底层原理。"
+  },
+  {
+    "title": "MemPalace/mempalace",
+    "url": "https://github.com/MemPalace/mempalace",
+    "source": "github-trending",
+    "popularity": 170,
+    "summary": "一款基准测试表现优异的开源 AI 记忆系统，为 AI Agent 提供持久化上下文存储和检索能力，支持跨会话记忆管理，且完全免费使用。"
+  },
+  {
+    "title": "vercel-labs/agent-browser",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "source": "github-trending",
+    "popularity": 105,
+    "summary": "Vercel 推出的面向 AI Agent 的浏览器自动化 CLI 工具，让 AI Agent 能够自主浏览网页、填充表单、提取数据，实现网页交互的自动化操作。"
+  },
+  {
+    "title": "NVIDIA/OpenShell",
+    "url": "https://github.com/NVIDIA/OpenShell",
+    "source": "github-trending",
+    "popularity": 74,
+    "summary": "NVIDIA 推出的面向自主 AI Agent 的安全私密运行时环境，提供沙箱隔离和权限控制机制，确保 AI Agent 在执行系统操作时的安全性和可控性。"
+  },
+  {
+    "title": "aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "source": "github-trending",
+    "popularity": 65,
+    "summary": "一个开源可扩展的 AI Agent 框架，不仅限于代码建议，还能自主完成安装、执行、编辑和测试等操作，支持接入任意 LLM 模型，适用于多种自动化开发场景。"
+  },
+  {
+    "title": "anthropics/claude-code-security-review",
+    "url": "https://github.com/anthropics/claude-code-security-review",
+    "source": "github-trending",
+    "popularity": 51,
+    "summary": "Anthropic 推出的基于 Claude 的 AI 代码安全审查 GitHub Action，可自动分析代码变更中的安全漏洞，集成到 CI/CD 流程中实现安全左移。"
+  }
+]

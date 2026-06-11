@@ -1,0 +1,142 @@
+[
+  {
+    "title": "chopratejas / headroom",
+    "url": "https://github.com/chopratejas/headroom",
+    "source": "github-trending",
+    "popularity": 3530,
+    "summary": "LLM Token 压缩工具，可在工具输出、日志、文件和 RAG 文本块送入大模型前将其压缩 60-95%，在大幅减少 Token 消耗的同时保持回答质量不变。提供库、代理和 MCP Server 三种集成方式。"
+  },
+  {
+    "title": "NousResearch / hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "source": "github-trending",
+    "popularity": 1735,
+    "summary": "NousResearch 推出的开源 AI Agent，支持多种 LLM 后端，提供技能、记忆、安全等模块化能力，可伴随用户不断成长和扩展，适用于个人助手和自动化工作流场景。"
+  },
+  {
+    "title": "nesquena / hermes-webui",
+    "url": "https://github.com/nesquena/hermes-webui",
+    "source": "github-trending",
+    "popularity": 719,
+    "summary": "Hermes Agent 的 Web 用户界面，支持从浏览器或手机端使用 Hermes Agent，提供友好的对话式交互体验，方便用户通过网页和移动设备与 AI Agent 交互。"
+  },
+  {
+    "title": "anomalyco / opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "source": "github-trending",
+    "popularity": 584,
+    "summary": "开源 AI 编程 Agent，运行在终端中，可帮助开发者自动完成代码编写、调试、重构等任务，支持多种 LLM 后端，是 Cursor / Claude Code 类工具的开源替代方案。"
+  },
+  {
+    "title": "Open-LLM-VTuber / Open-LLM-VTuber",
+    "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+    "source": "github-trending",
+    "popularity": 581,
+    "summary": "开源项目，支持与任意 LLM 进行免手操作语音对话，具备语音打断和 Live2D 面部追踪功能，可跨平台本地运行，适用于 AI 虚拟主播和语音助手场景。"
+  },
+  {
+    "title": "supermemoryai / supermemory",
+    "url": "https://github.com/supermemoryai/supermemory",
+    "source": "github-trending",
+    "popularity": 600,
+    "summary": "面向 AI 时代的高性能记忆引擎和 API 服务，为 LLM 和 AI Agent 提供极快、可扩展的长期记忆存储能力，可作为 Memory Layer 集成到任意 AI 应用中。"
+  },
+  {
+    "title": "fathah / hermes-desktop",
+    "url": "https://github.com/fathah/hermes-desktop",
+    "source": "github-trending",
+    "popularity": 417,
+    "summary": "Hermes Agent 的桌面客户端应用，为用户提供本地化的 AI Agent 交互体验，支持在桌面环境中直接使用 Hermes 的各项 AI 能力。"
+  },
+  {
+    "title": "openai / codex",
+    "url": "https://github.com/openai/codex",
+    "source": "github-trending",
+    "popularity": 342,
+    "summary": "OpenAI 官方推出的轻量级终端编码 Agent，可在命令行中运行，支持自动读取、编写和执行代码，基于 Codex 模型驱动的 AI 编程助手。"
+  },
+  {
+    "title": "DayuanJiang / next-ai-draw-io",
+    "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+    "source": "github-trending",
+    "popularity": 337,
+    "summary": "基于 Next.js 的 AI 图表绘制应用，集成 draw.io，支持通过自然语言指令创建、修改和优化图表，实现 AI 驱动的可视化制图体验。"
+  },
+  {
+    "title": "github / spec-kit",
+    "url": "https://github.com/github/spec-kit",
+    "source": "github-trending",
+    "popularity": 311,
+    "summary": "GitHub 官方发布的规格驱动开发工具包，帮助开发者采用 Spec-Driven Development 工作流，为 AI 编程 Agent 提供精确的开发规格，提升 AI 辅助开发质量。"
+  },
+  {
+    "title": "Fission-AI / OpenSpec",
+    "url": "https://github.com/Fission-AI/OpenSpec",
+    "source": "github-trending",
+    "popularity": 246,
+    "summary": "面向 AI 编程助手的规格驱动开发（SDD）框架，帮助开发者先编写精确的功能规格，再由 AI Agent 根据规格自动生成代码，提升 AI 辅助编码的准确性和一致性。"
+  },
+  {
+    "title": "lfnovo / open-notebook",
+    "url": "https://github.com/lfnovo/open-notebook",
+    "source": "github-trending",
+    "popularity": 227,
+    "summary": "Google NotebookLM 的开源替代实现，具备更高的灵活性和更多功能。用户可将文档、网页等资料导入，通过 AI 进行智能摘要、问答和知识管理。"
+  },
+  {
+    "title": "ogulcancelik / herdr",
+    "url": "https://github.com/ogulcancelik/herdr",
+    "source": "github-trending",
+    "popularity": 227,
+    "summary": "终端中的 AI Agent 多路复用器，可在同一界面同时管理和调度多个 AI Agent，适合需要并行使用多个 AI 编码助手的开发者。"
+  },
+  {
+    "title": "QuantumNous / new-api",
+    "url": "https://github.com/QuantumNous/new-api",
+    "source": "github-trending",
+    "popularity": 219,
+    "summary": "统一 AI 模型聚合与分发网关，支持将各种 LLM 交叉转换为 OpenAI / Claude / Gemini 兼容格式，提供集中化的个人和企业模型管理能力。"
+  },
+  {
+    "title": "BenedictKing / ccx",
+    "url": "https://github.com/BenedictKing/ccx",
+    "source": "github-trending",
+    "popularity": 157,
+    "summary": "Claude / Codex / Gemini API 代理服务，提供统一的 API 转发能力，方便开发者在一个端点后管理多个 LLM 提供商的 API 调用和密钥。"
+  },
+  {
+    "title": "jundot / omlx",
+    "url": "https://github.com/jundot/omlx",
+    "source": "github-trending",
+    "popularity": 117,
+    "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，通过 macOS 菜单栏管理，为本地部署大模型提供高性能推理能力。"
+  },
+  {
+    "title": "vercel-labs / agent-browser",
+    "url": "https://github.com/vercel-labs/agent-browser",
+    "source": "github-trending",
+    "popularity": 105,
+    "summary": "Vercel 推出的面向 AI Agent 的浏览器自动化命令行工具，让 AI Agent 能够自主浏览网页、填写表单、提取信息，是构建 Web 自动化 Agent 的基础设施。"
+  },
+  {
+    "title": "PaddlePaddle / PaddleOCR",
+    "url": "https://github.com/PaddlePaddle/PaddleOCR",
+    "source": "github-trending",
+    "popularity": 105,
+    "summary": "百度飞桨团队开源的 OCR 工具包，可将 PDF 和图片文档转换为结构化数据以供 AI 使用，支持 100+ 语言，是连接视觉文档与 LLM 的桥梁工具。"
+  },
+  {
+    "title": "NVIDIA / OpenShell",
+    "url": "https://github.com/NVIDIA/OpenShell",
+    "source": "github-trending",
+    "popularity": 74,
+    "summary": "NVIDIA 推出的面向自主 AI Agent 的安全隐私运行时环境，为 AI Agent 提供沙箱化的执行环境，确保 Agent 在执行系统操作时的安全性和隔离性。"
+  },
+  {
+    "title": "Gentleman-Programming / engram",
+    "url": "https://github.com/Gentleman-Programming/engram",
+    "source": "github-trending",
+    "popularity": 37,
+    "summary": "面向 AI 编码 Agent 的持久化记忆系统，基于 SQLite + FTS5 构建，提供 MCP Server、HTTP API 和 CLI 接口，让不同 AI Agent 共享和检索长期记忆。"
+  }
+]

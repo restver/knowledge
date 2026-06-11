@@ -64,31 +64,6 @@ color: blue
 
 ---
 
-## 输出格式
-
-以 JSON 数组输出，严格遵循以下结构：
-
-```json
-[
-  {
-    "title": "original title in English",
-    "url": "https://github.com/user/repo",
-    "source": "github-trending",
-    "popularity": 256,
-    "summary": "中文摘要，简洁描述该项目或文章的核心内容和技术亮点"
-  },
-  {
-    "title": "HN Discussion: Some Interesting Topic",
-    "url": "https://news.ycombinator.com/item?id=123456",
-    "source": "hacker-news",
-    "popularity": 320,
-    "summary": "中文摘要，概括讨论主题、关键观点和社区反馈"
-  }
-]
-```
-
----
-
 ## 质量自查清单
 
 在输出结果前，逐项自检：

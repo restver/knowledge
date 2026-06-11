@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Hmbown/DeepSeek-TUI",
+    "url": "https://github.com/Hmbown/DeepSeek-TUI",
+    "source": "github-trending",
+    "popularity": 5799,
+    "summary": "基于终端的 DeepSeek 模型编程 Agent 工具，用 Rust 编写，支持在命令行中直接调用 DeepSeek 模型进行代码生成和智能对话。"
+  },
+  {
+    "title": "tinyhumansai/openhuman",
+    "url": "https://github.com/tinyhumansai/openhuman",
+    "source": "github-trending",
+    "popularity": 1690,
+    "summary": "开源个人 AI 超级智能助手，主打隐私保护、简洁易用且功能强大，可本地部署运行，适合个人知识管理和智能助理场景。"
+  },
+  {
+    "title": "anthropics/financial-services",
+    "url": "https://github.com/anthropics/financial-services",
+    "source": "github-trending",
+    "popularity": 1343,
+    "summary": "Anthropic 官方发布的金融服务业 AI Agent 参考实现，覆盖投行、股权研究、私募、财富管理等场景，提供完整的 Agent、技能插件和 MCP 数据连接器。"
+  },
+  {
+    "title": "farion1231/cc-switch",
+    "url": "https://github.com/farion1231/cc-switch",
+    "source": "github-trending",
+    "popularity": 1282,
+    "summary": "跨平台桌面端 AI 编码助手一体化管理工具，支持 Claude Code、Codex、OpenCode、OpenClaw 和 Gemini CLI 的统一管理和切换。"
+  },
+  {
+    "title": "VectifyAI/PageIndex",
+    "url": "https://github.com/VectifyAI/PageIndex",
+    "source": "github-trending",
+    "popularity": 943,
+    "summary": "面向文档理解的索引工具，采用无向量、基于推理的 RAG 方法，为文档问答提供更精准的检索能力，大幅提升 RAG 系统效果。"
+  },
+  {
+    "title": "rtk-ai/rtk",
+    "url": "https://github.com/rtk-ai/rtk",
+    "source": "github-trending",
+    "popularity": 858,
+    "summary": "CLI 代理工具，可将 LLM 在常见开发命令上的 token 消耗降低 60-90%。单 Rust 二进制文件，零依赖，高效优化 LLM 调用成本。"
+  },
+  {
+    "title": "colbymchenry/codegraph",
+    "url": "https://github.com/colbymchenry/codegraph",
+    "source": "github-trending",
+    "popularity": 857,
+    "summary": "为 Claude Code、Codex 和 Cursor 提供预索引的代码知识图谱，通过向 AI Agent 注入项目结构理解来减少 token 消耗和工具调用次数，100% 本地运行。"
+  },
+  {
+    "title": "K-Dense-AI/scientific-agent-skills",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+    "source": "github-trending",
+    "popularity": 762,
+    "summary": "面向科研、工程、分析和金融等领域的即用型 AI Agent 技能集合，提供预构建的 Agent Skills，可直接集成到各类 AI 编码工具中。"
+  },
+  {
+    "title": "Anil-matcha/Open-Generative-AI",
+    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+    "source": "github-trending",
+    "popularity": 703,
+    "summary": "开源 AI 图像与视频生成平台，集成 200+ 模型（Flux、Midjourney、Kling、Sora、Veo 等），支持自部署，MIT 许可证。"
+  },
+  {
+    "title": "z-lab/dflash",
+    "url": "https://github.com/z-lab/dflash",
+    "source": "github-trending",
+    "popularity": 671,
+    "summary": "面向 Flash 推测解码的分块扩散方法，是一种新型 LLM 推理加速技术，通过分块扩散策略显著提升推理速度。"
+  },
+  {
+    "title": "LearningCircuit/local-deep-research",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "source": "github-trending",
+    "popularity": 559,
+    "summary": "本地化深度研究工具，在 SimpleQA 基准上达到约 95% 准确率，支持所有本地和云端 LLM，集成 10+ 搜索引擎和私有文档检索，全程本地加密运行。"
+  },
+  {
+    "title": "InsForge/InsForge",
+    "url": "https://github.com/InsForge/InsForge",
+    "source": "github-trending",
+    "popularity": 460,
+    "summary": "面向 Agent 编程的一站式开源后端平台，为 AI 编码 Agent 提供数据库、认证、存储、计算、托管和 AI 网关等基础设施，支持全栈应用端到端交付。"
+  },
+  {
+    "title": "aaif-goose/goose",
+    "url": "https://github.com/aaif-goose/goose",
+    "source": "github-trending",
+    "popularity": 390,
+    "summary": "开源可扩展的 AI Agent，超越代码建议，支持安装、执行、编辑和测试，可接入任意 LLM，适用于自动化开发工作流。"
+  },
+  {
+    "title": "shareAI-lab/learn-claude-code",
+    "url": "https://github.com/shareAI-lab/learn-claude-code",
+    "source": "github-trending",
+    "popularity": 317,
+    "summary": "从零构建一个类 Claude Code 的 Agent Harness 教程项目，核心理念是'只需 Bash 即可实现'，帮助开发者理解 AI 编码 Agent 的工作原理。"
+  },
+  {
+    "title": "mksglu/context-mode",
+    "url": "https://github.com/mksglu/context-mode",
+    "source": "github-trending",
+    "popularity": 260,
+    "summary": "面向 AI 编码 Agent 的上下文窗口优化工具，通过沙箱化工具输出实现 98% 的上下文缩减，支持 14 个主流编码平台。"
+  },
+  {
+    "title": "code-yeongyu/oh-my-openagent",
+    "url": "https://github.com/code-yeongyu/oh-my-openagent",
+    "source": "github-trending",
+    "popularity": 257,
+    "summary": "开源 Agent 编排框架，定位为最佳 Agent Harness，提供统一的 AI 编码 Agent 管理和编排能力。"
+  },
+  {
+    "title": "dograh-hq/dograh",
+    "url": "https://github.com/dograh-hq/dograh",
+    "source": "github-trending",
+    "popularity": 223,
+    "summary": "开源语音 Agent 平台，支持构建和部署智能语音交互应用，适合客服、助手等场景。"
+  },
+  {
+    "title": "langgenius/dify",
+    "url": "https://github.com/langgenius/dify",
+    "source": "github-trending",
+    "popularity": 181,
+    "summary": "生产就绪的 AI Agent 工作流开发平台，支持可视化编排、RAG 检索增强生成、多模型接入，可快速构建和部署复杂的 AI 应用。"
+  },
+  {
+    "title": "vercel-labs/open-agents",
+    "url": "https://github.com/vercel-labs/open-agents",
+    "source": "github-trending",
+    "popularity": 131,
+    "summary": "Vercel 开源的云原生 Agent 构建模板，提供完整的云 Agent 开发框架和最佳实践，帮助开发者快速搭建可扩展的 AI Agent 服务。"
+  },
+  {
+    "title": "Light-Heart-Labs/DreamServer",
+    "url": "https://github.com/Light-Heart-Labs/DreamServer",
+    "source": "github-trending",
+    "popularity": 112,
+    "summary": "全功能本地 AI 平台，集成 LLM 推理、聊天 UI、语音交互、Agent、工作流、RAG 和图像生成，无需云端和订阅，完全本地运行。"
+  }
+]
